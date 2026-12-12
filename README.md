@@ -22,7 +22,7 @@ There is no build step, no server-side code, no account and no dependencies. Not
 The game uses JavaScript modules, which browsers only load over HTTP, so open it through a small local web server rather than by double-clicking `index.html`.
 
 ```bash
-git clone <this repository>
+git clone https://github.com/CharlieGraham71/riverbend-holdem.git
 cd riverbend-holdem
 python3 -m http.server 8080
 ```
