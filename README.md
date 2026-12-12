@@ -4,6 +4,8 @@ A play-money No-Limit Texas Hold'em table that runs in any modern browser. You s
 
 There is no build step, no server-side code, no account and no dependencies. Nothing leaves your device: statistics and hand history are saved in your browser's local storage.
 
+**Play it now:** <https://charliegraham71.github.io/riverbend-holdem/>
+
 **Play money only.** This is a game for fun and practice. It has no real-money features.
 
 ## Features
@@ -17,7 +19,7 @@ There is no build step, no server-side code, no account and no dependencies. Not
 - Keyboard shortcuts: `F` fold, `C` check or call, `R` bet or raise
 - Three game speeds, and a layout that adapts to phones and tablets
 
-## Run it
+## Run it on your own device
 
 The game uses JavaScript modules, which browsers only load over HTTP, so open it through a small local web server rather than by double-clicking `index.html`.
 
